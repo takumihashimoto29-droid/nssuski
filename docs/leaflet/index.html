@@ -93,7 +93,30 @@ body{background:var(--bg);color:var(--k);font:400 13px/1.6 NotoJP,"Noto Sans JP"
 </head>
 <body>
 <main class="stage">
-<nav class="mode" aria-label="表示の切り替え"><button id="m-color" type="button">カラー版</button><button id="m-mono" type="button">白黒印刷用</button></nav>
+
+<!-- 1: cover -->
+<div class="slot"><section class="page" id="p1">
+  <svg class="abs" style="left:0;top:0;width:794px;height:1123px" viewBox="0 0 794 1123" aria-hidden="true">
+    <g class="cloud"><path d="M560 140c0-22 18-40 40-40 16 0 30 9 36 23 4-2 9-3 14-3 19 0 34 15 34 34H560z"/><path d="M640 300c0-12 10-22 22-22 9 0 16 5 20 12 2-1 5-1 7-1 11 0 19 8 19 19h-68z"/></g>
+  </svg>
+  <div class="abs sun"></div>
+  <div class="abs title">
+    <span class="tag">補助学生が本気でおすすめ！</span>
+    <h1>スキー実習<span>あると便利な持ち物</span></h1>
+  </div>
+  <p class="abs lead">必須の持ち物じゃないけど、何度も実習に行った補助学生が「持っていってよかった！」と思ったものを集めました。</p>
+  <div class="abs globe"></div>
+  <div id="picks"></div>
+  <svg class="abs snow" viewBox="0 0 794 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C120 60 220 120 330 80 S560 40 650 90 S760 100 794 70 V260 H0Z" fill="#fff" opacity=".22"/></svg>
+  <div class="abs crew">
+    <div class="p"><img src="img/hassy_2.webp" alt="Hassy" style="height:240px"><b>Hassy</b></div>
+    <div class="p"><img src="img/mao_ue.webp" alt="Mao" style="height:180px"><b>Mao</b></div>
+    <div class="p"><img src="img/yuzu-pon_ue.webp" alt="yuzu-pon" style="height:155px"><b>yuzu-pon</b></div>
+    <div class="p"><img class="flip" src="img/shake-chan_2.webp" alt="shake-chan" style="height:240px"><b>shake-chan</b></div>
+  </div>
+  <div class="abs who">去年の実習に参加した補助学生4人が選びました</div>
+  <div class="abs toc"><span>ゲレンデ編 → 1ページ</span><span>宿・生活編 → 2ページ</span></div>
+</section></div>
 
 <!-- 2: slope -->
 <div class="slot"><section class="page" id="p2">
@@ -180,16 +203,14 @@ const g3=[
 {who:1},
 {n:'洗たくセット',w:1,i:['net','hanger','clips'],d:'洗たくネット・ハンガー・洗たくばさみ付きハンガー。濡れたインナーや靴下、グローブを部屋で干せる。洗たくばさみがたくさん付いたハンガーが特に便利。'}
 ];
+document.getElementById('picks').innerHTML=[['bala',130,520],['strap',397,500],['kairo',664,540],['glove',296,668],['med',500,668]].map(([k,x,y])=>`<svg class="pick" viewBox="0 0 110 110" style="left:${x}px;top:${y}px" aria-hidden="true">${I[k]}</svg>`).join('');
 document.getElementById('g2').innerHTML=g2.map(cell).join('');
 document.getElementById('g3').innerHTML=g3.map(cell).join('');
 const g2el=document.getElementById('g2');g2el.style.gridAutoRows='254px';
 document.getElementById('g3').style.gridAutoRows='250px';
 const fit=()=>{const w=Math.min(794,document.documentElement.clientWidth-32);const s=w/794;for(const sl of document.querySelectorAll('.slot')){sl.style.width=794*s+'px';sl.style.height=1123*s+'px';sl.firstElementChild.style.transform=s<1?`scale(${s})`:''}};
 fit();addEventListener('resize',fit);
-const mode=()=>{const m=location.hash==='#mono';document.documentElement.classList.toggle('mono',m);document.getElementById('m-mono').setAttribute('aria-pressed',m);document.getElementById('m-color').setAttribute('aria-pressed',!m)};
-document.getElementById('m-mono').addEventListener('click',()=>{location.hash='mono'});
-document.getElementById('m-color').addEventListener('click',()=>{location.hash='color'});
-addEventListener('hashchange',mode);mode();
+
 }
 </script>
 </body>
