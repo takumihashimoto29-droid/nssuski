@@ -84,7 +84,7 @@ body{background:var(--bg);color:var(--k);font:400 13px/1.6 NotoJP,"Noto Sans JP"
 .mono .snow,.mono .sun,.mono .cloud{display:none}
 .mono .who{color:var(--k)}
 .mono .toc span{border:3px solid var(--k)}
-.mono .ic{background:#fff;border:3px solid var(--k)}
+.mono .ic{background:#fff;border:3px solid var(--k)}.mono .ic svg{inset:0}.mono .stm{stroke:var(--k)}
 .mono .foot{background:#fff;color:var(--k);border-top:4px solid var(--k)}
 .mono .flogo{filter:brightness(0);opacity:.85}
 .mono .pg{color:var(--k)!important}
@@ -172,7 +172,7 @@ sun:`<path d="M8 46h94" ${st}/><path d="M12 46h36v14c0 10-8 18-18 18s-18-8-18-18
 phone:`<path d="M30 24C30 60 80 60 80 24" fill="none" stroke="${C}" stroke-width="6" stroke-linecap="round"/><rect x="34" y="40" width="42" height="68" rx="8" fill="${K}" ${st}/><rect x="40" y="48" width="30" height="48" rx="3" fill="${W}"/><circle cx="55" cy="101" r="2.5" fill="${W}"/>`,
 shoeOk:`<path d="M14 78c0-14 10-24 24-24h18c8 0 14-8 22-8h4c10 0 16 10 16 22v12H14z" fill="${W}" ${st}/><path d="M60 46c4-10 14-14 24-10 8 4 12 12 12 22" fill="${Y}" ${st}/><path d="M12 80h88v8c0 4-3 6-6 6H18c-3 0-6-2-6-6z" fill="${C}" ${st}/>`,
 shoeNg:`<path d="M14 80c0-12 8-20 20-20h22c10 0 18-10 30-10h6c6 0 8 4 8 10v20z" fill="${W}" ${st}/><path d="M12 80h88v8c0 4-3 6-6 6H18c-3 0-6-2-6-6z" fill="${K}" ${st}/>`,
-cup:`<path d="M26 34h50v48c0 10-8 18-18 18H44c-10 0-18-8-18-18z" fill="${W}" ${st}/><path d="M76 46h8c8 0 12 6 12 12s-4 12-12 12h-8" fill="none" ${st}/><path d="M38 24c-4-4 4-8 0-12M52 24c-4-4 4-8 0-12M66 24c-4-4 4-8 0-12" fill="none" stroke="${W}" stroke-width="4" stroke-linecap="round"/><rect x="26" y="34" width="50" height="10" fill="${C}" stroke="${K}" stroke-width="4"/>`,
+cup:`<path d="M26 34h50v48c0 10-8 18-18 18H44c-10 0-18-8-18-18z" fill="${W}" ${st}/><path d="M76 46h8c8 0 12 6 12 12s-4 12-12 12h-8" fill="none" ${st}/><path class="stm" d="M38 24c-4-4 4-8 0-12M52 24c-4-4 4-8 0-12M66 24c-4-4 4-8 0-12" fill="none" stroke="${W}" stroke-width="4" stroke-linecap="round"/><rect x="26" y="34" width="50" height="10" fill="${C}" stroke="${K}" stroke-width="4"/>`,
 tea:`<path d="M55 12v30" ${st}/><rect x="40" y="6" width="30" height="16" fill="${C}" ${st}/><path d="M32 42h46l6 52c0 6-4 10-10 10H36c-6 0-10-4-10-10z" fill="${W}" ${st}/><path d="M36 70c10-6 28 6 38 0v24H36z" fill="#9cc55a" opacity=".9"/><path d="M32 42h46l6 52c0 6-4 10-10 10H36c-6 0-10-4-10-10z" fill="none" ${st}/>`,
 snack:`<path d="M14 40l16 8-16 8zM96 40l-16 8 16 8z" fill="${C}" ${st}/><rect x="28" y="34" width="54" height="28" rx="14" fill="${C}" ${st}/><path d="M42 40v16M55 40v16M68 40v16" stroke="${W}" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="86" r="18" fill="#e0a64e" ${st}/><g fill="${K}"><circle cx="34" cy="82" r="2.5"/><circle cx="44" cy="90" r="2.5"/><circle cx="44" cy="78" r="2.5"/></g><rect x="62" y="70" width="34" height="34" rx="4" fill="${W}" ${st} transform="rotate(10 79 87)"/>`,
 ticket:`<path d="M55 30V14" stroke="${K}" stroke-width="3"/><circle cx="55" cy="14" r="9" fill="${C}" ${st}/><rect x="28" y="30" width="54" height="72" rx="6" fill="${W}" ${st}/><rect x="35" y="42" width="40" height="30" rx="2" fill="${Y}" ${st}/><path d="M42 50h26M42 60h16" ${st}/><path d="M38 84h34M38 93h22" stroke="${K}" stroke-width="3" stroke-linecap="round" opacity=".5"/>`,
@@ -181,7 +181,7 @@ net:`<path d="M30 30h50l8 62c0 6-5 10-10 10H32c-5 0-10-4-10-10z" fill="${W}" ${s
 hanger:`<path d="M55 30c0-10 12-10 12-2 0 6-12 6-12 14L14 78h82z" fill="none" ${st}/><path d="M14 78h82" ${st}/>`,
 clips:`<path d="M55 10c8 0 8 10 0 12v8" fill="none" ${st}/><ellipse cx="55" cy="38" rx="40" ry="10" fill="${C}" ${st}/><g ${st} fill="none"><path d="M24 44v18M42 47v20M55 48v20M68 47v20M86 44v18"/></g><g fill="${Y}" ${st}><rect x="19" y="62" width="10" height="16" rx="2"/><rect x="37" y="67" width="10" height="16" rx="2"/><rect x="50" y="68" width="10" height="16" rx="2"/><rect x="63" y="67" width="10" height="16" rx="2"/><rect x="81" y="62" width="10" height="16" rx="2"/></g><path d="M44 84h24v14H44z" fill="${W}" ${st}/>`
 };
-const ic=(k,m)=>`<div class="ic"><svg viewBox="0 0 110 110" aria-hidden="true"><g>${I[k]}</g></svg>${m?`<span class="mark ${m==='○'?'ok':'ng'}">${m}</span>`:''}</div>`;
+const ic=(k,m)=>`<div class="ic"><svg data-k="${k}" viewBox="0 0 110 110" aria-hidden="true"><g>${I[k]}</g></svg>${m?`<span class="mark ${m==='○'?'ok':'ng'}">${m}</span>`:''}</div>`;
 const cell=o=>o.who?`<div class="cell whoc"><div class="disc dc"></div><figure><img src="img/yuzu-pon.webp" alt="yuzu-pon"><span class="name" style="transform:translateX(-20px)">yuzu-pon</span></figure></div>`:o.crew?`<div class="cell w2 crew2"><figure><img src="img/hassy.webp" alt="Hassy"><span class="name">Hassy</span></figure><figure><img src="img/shake-chan.webp" alt="shake-chan"><span class="name">shake-chan</span></figure></div>`:`<div class="cell${o.w?' w2':''}${o.w3?' w3':''}${o.sm?' sm':''}"><div class="art">${o.i.map(x=>Array.isArray(x)?ic(x[0],x[1]):ic(x)).join('')}</div><h3>${o.n}</h3><p>${o.d}</p>${o.t?`<p class="tip"><b>選び方</b>${o.t}</p>`:''}</div>`;
 const g2=[
 {n:'バラクラバ',i:['bala'],d:'目出し帽のこと。顔から首まで覆えて、吹雪やリフトの上でも寒くない。ネックウォーマーより隙間ができにくい。',t:'薄手でかさばらないもの'},
@@ -208,7 +208,8 @@ document.getElementById('g2').innerHTML=g2.map(cell).join('');
 document.getElementById('g3').innerHTML=g3.map(cell).join('');
 const g2el=document.getElementById('g2');g2el.style.gridAutoRows='254px';
 document.getElementById('g3').style.gridAutoRows='250px';
-const fitIc=()=>{for(const sv of document.querySelectorAll('.ic svg')){const b=sv.firstElementChild.getBBox();const w=b.width+5,h=b.height+5;const S=Math.hypot(w,h)/0.86;sv.setAttribute('viewBox',`${b.x+b.width/2-S/2} ${b.y+b.height/2-S/2} ${S} ${S}`)}};fitIc();
+const NUDGE={};
+const fitIc=()=>{for(const sv of document.querySelectorAll('.ic svg')){const b=sv.firstElementChild.getBBox();const w=b.width+5,h=b.height+5;const S=Math.hypot(w,h)/0.86;const [nx,ny]=NUDGE[sv.dataset.k]||[0,0];const u=S/78;sv.setAttribute('viewBox',`${b.x+b.width/2-S/2-nx*u} ${b.y+b.height/2-S/2-ny*u} ${S} ${S}`)}};fitIc();
 const fit=()=>{const w=Math.min(794,document.documentElement.clientWidth-32);const s=w/794;for(const sl of document.querySelectorAll('.slot')){sl.style.width=794*s+'px';sl.style.height=1123*s+'px';sl.firstElementChild.style.transform=s<1?`scale(${s})`:''}};
 fit();addEventListener('resize',fit);
 
