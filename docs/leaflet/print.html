@@ -99,8 +99,8 @@ body{background:var(--bg);color:var(--k);font:400 13px/1.6 NotoJP,"Noto Sans JP"
 <div class="slot"><section class="page" id="p2">
   <div class="abs disc" style="left:-150px;top:-150px;width:360px;height:360px"></div>
   <div class="abs disc" style="right:-150px;top:-150px;width:360px;height:360px"></div>
-  <figure class="abs who2" style="left:22px"><img src="img/hassy_2.webp" alt="Hassy" style="height:212px"><span class="name">Hassy</span></figure>
-  <figure class="abs who2" style="right:22px"><img class="flip" src="img/mao.webp" alt="Mao" style="height:212px"><span class="name">Mao</span></figure>
+  <figure class="abs who2" style="left:22px"><img src="img/hassy_2.webp" alt="Hassy" style="height:212px"><span class="name" style="transform:translateX(-24px)">Hassy</span></figure>
+  <figure class="abs who2" style="right:22px"><img class="flip" src="img/mao.webp" alt="Mao" style="height:212px"><span class="name" style="transform:translateX(27px)">Mao</span></figure>
   <div class="abs hc">
     <span class="tag">補助学生が本気でおすすめ！</span>
     <h1 class="t1">スキー実習<span>あると便利な持ち物</span></h1>
@@ -114,7 +114,7 @@ body{background:var(--bg);color:var(--k);font:400 13px/1.6 NotoJP,"Noto Sans JP"
 <!-- 3: room -->
 <div class="slot"><section class="page" id="p3">
   <div class="abs disc" style="right:-150px;top:-150px;width:360px;height:360px"></div>
-  <figure class="abs who2" style="right:22px"><img class="flip" src="img/shake-chan_2.webp" alt="shake-chan" style="height:200px"><span class="name">shake-chan</span></figure>
+  <figure class="abs who2" style="right:22px"><img class="flip" src="img/shake-chan_2.webp" alt="shake-chan" style="height:200px"><span class="name" style="transform:translateX(8px)">shake-chan</span></figure>
   <div class="abs hl">
     <span class="tag">補助学生が本気でおすすめ！</span>
     <h2>宿・生活編</h2>
@@ -158,8 +158,8 @@ net:`<path d="M30 30h50l8 62c0 6-5 10-10 10H32c-5 0-10-4-10-10z" fill="${W}" ${s
 hanger:`<path d="M55 30c0-10 12-10 12-2 0 6-12 6-12 14L14 78h82z" fill="none" ${st}/><path d="M14 78h82" ${st}/>`,
 clips:`<path d="M55 10c8 0 8 10 0 12v8" fill="none" ${st}/><ellipse cx="55" cy="38" rx="40" ry="10" fill="${C}" ${st}/><g ${st} fill="none"><path d="M24 44v18M42 47v20M55 48v20M68 47v20M86 44v18"/></g><g fill="${Y}" ${st}><rect x="19" y="62" width="10" height="16" rx="2"/><rect x="37" y="67" width="10" height="16" rx="2"/><rect x="50" y="68" width="10" height="16" rx="2"/><rect x="63" y="67" width="10" height="16" rx="2"/><rect x="81" y="62" width="10" height="16" rx="2"/></g><path d="M44 84h24v14H44z" fill="${W}" ${st}/>`
 };
-const ic=(k,m)=>`<div class="ic"><svg viewBox="0 0 110 110" aria-hidden="true">${I[k]}</svg>${m?`<span class="mark ${m==='○'?'ok':'ng'}">${m}</span>`:''}</div>`;
-const cell=o=>o.who?`<div class="cell whoc"><div class="disc dc"></div><figure><img src="img/yuzu-pon.webp" alt="yuzu-pon"><span class="name">yuzu-pon</span></figure></div>`:o.crew?`<div class="cell w2 crew2"><figure><img src="img/hassy.webp" alt="Hassy"><span class="name">Hassy</span></figure><figure><img src="img/shake-chan.webp" alt="shake-chan"><span class="name">shake-chan</span></figure></div>`:`<div class="cell${o.w?' w2':''}${o.w3?' w3':''}${o.sm?' sm':''}"><div class="art">${o.i.map(x=>Array.isArray(x)?ic(x[0],x[1]):ic(x)).join('')}</div><h3>${o.n}</h3><p>${o.d}</p>${o.t?`<p class="tip"><b>選び方</b>${o.t}</p>`:''}</div>`;
+const ic=(k,m)=>`<div class="ic"><svg viewBox="0 0 110 110" aria-hidden="true"><g>${I[k]}</g></svg>${m?`<span class="mark ${m==='○'?'ok':'ng'}">${m}</span>`:''}</div>`;
+const cell=o=>o.who?`<div class="cell whoc"><div class="disc dc"></div><figure><img src="img/yuzu-pon.webp" alt="yuzu-pon"><span class="name" style="transform:translateX(-20px)">yuzu-pon</span></figure></div>`:o.crew?`<div class="cell w2 crew2"><figure><img src="img/hassy.webp" alt="Hassy"><span class="name">Hassy</span></figure><figure><img src="img/shake-chan.webp" alt="shake-chan"><span class="name">shake-chan</span></figure></div>`:`<div class="cell${o.w?' w2':''}${o.w3?' w3':''}${o.sm?' sm':''}"><div class="art">${o.i.map(x=>Array.isArray(x)?ic(x[0],x[1]):ic(x)).join('')}</div><h3>${o.n}</h3><p>${o.d}</p>${o.t?`<p class="tip"><b>選び方</b>${o.t}</p>`:''}</div>`;
 const g2=[
 {n:'バラクラバ',i:['bala'],d:'目出し帽のこと。顔から首まで覆えて、吹雪やリフトの上でも寒くない。ネックウォーマーより隙間ができにくい。',t:'薄手でかさばらないもの'},
 {n:'リフト券ホルダー',i:['ticket'],d:'安いものでいいので買っておこう。毎年なくす人がいます。去年はHassyが外したときに落としてしまい、先生方にご迷惑をかけました。必ず腕に付けっぱなしにしよう！'},
@@ -184,6 +184,7 @@ document.getElementById('g2').innerHTML=g2.map(cell).join('');
 document.getElementById('g3').innerHTML=g3.map(cell).join('');
 const g2el=document.getElementById('g2');g2el.style.gridAutoRows='254px';
 document.getElementById('g3').style.gridAutoRows='250px';
+const fitIc=()=>{for(const sv of document.querySelectorAll('.ic svg')){const b=sv.firstElementChild.getBBox();const w=b.width+5,h=b.height+5;const S=Math.hypot(w,h)/0.86;sv.setAttribute('viewBox',`${b.x+b.width/2-S/2} ${b.y+b.height/2-S/2} ${S} ${S}`)}};fitIc();
 const fit=()=>{const w=Math.min(794,document.documentElement.clientWidth-32);const s=w/794;for(const sl of document.querySelectorAll('.slot')){sl.style.width=794*s+'px';sl.style.height=1123*s+'px';sl.firstElementChild.style.transform=s<1?`scale(${s})`:''}};
 fit();addEventListener('resize',fit);
 const mode=()=>{const m=location.hash==='#mono';document.documentElement.classList.toggle('mono',m);document.getElementById('m-mono').setAttribute('aria-pressed',m);document.getElementById('m-color').setAttribute('aria-pressed',!m)};
