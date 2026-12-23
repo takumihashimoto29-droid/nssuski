@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スキー実習 新人補助学生の持ち物</title>
+<meta name="description" content="去年の補助学生4人が、今年はじめて参加する補助学生にすすめる持ち物。補助学生向けの10品と、みんな共通の15品を紹介します。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%23007fff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Logo;src:url(fonts/logo.woff2) format("woff2");font-display:block}
+@font-face{font-family:NotoJP;src:url(fonts/noto-400.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:NotoJP;src:url(fonts/noto-700.woff2) format("woff2");font-weight:700;font-display:block}
+:root{--y:#ffe600;--b:#007fff;--c:#ef3b2c;--k:#333;--w:#fff;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}html,body{margin:0}
+body{background:var(--y);color:var(--k);font:400 15px/1.7 NotoJP,"Noto Sans JP",sans-serif;overflow-x:clip}
+img{max-width:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.tag{display:inline-block;background:var(--k);color:var(--w);font:400 clamp(16px,2.2vw,22px)/1 Logo,sans-serif;padding:.45em .7em .55em}
+.flip{transform:scaleX(-1)}
+.pp{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pp img{height:calc(var(--h)*1px*var(--s,1));display:block}
+.name{background:var(--k);color:var(--w);font:400 clamp(14px,1.8vw,18px)/1 Logo,sans-serif;padding:6px 10px 8px;transform:translateX(calc(var(--h)*1px*var(--s,1)*var(--o)))}
+/* hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(24px,5vw,56px)}
+.hero h1{margin:.35em 0 0;font:400 clamp(56px,11vw,128px)/.9 Logo,sans-serif;letter-spacing:-.02em}
+.hero h1 span{display:block;font-size:.52em;line-height:1.1;margin-top:.15em}
+.hero .lead{margin:1.2em 0 0;max-width:30em;font-weight:700;font-size:clamp(15px,1.8vw,18px)}
+.hero .sun{position:absolute;right:clamp(-40px,6vw,80px);top:clamp(40px,8vw,90px);width:clamp(70px,12vw,130px);aspect-ratio:1;border-radius:50%;background:var(--c)}
+.picks{display:flex;justify-content:center;gap:clamp(4px,3vw,40px);margin:clamp(16px,3vw,28px) 0 0;flex-wrap:wrap}
+.picks svg{width:clamp(64px,13vw,130px);height:auto}
+.band{position:relative;margin-top:clamp(8px,2vw,20px);padding:0 0 clamp(28px,5vw,48px)}
+.band::before{content:"";position:absolute;left:-30%;right:-30%;top:clamp(60px,10vw,120px);bottom:0;background:var(--b);border-radius:50% 50% 0 0/clamp(80px,14vw,200px) clamp(80px,14vw,200px) 0 0}
+.crew{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,2vw,24px);--s:1}
+.band .who{position:relative;text-align:center;color:var(--w);font:400 clamp(18px,2.6vw,26px)/1.3 Logo,sans-serif;margin:24px 0 14px}
+.toc{position:relative;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.toc a{background:var(--w);color:var(--k);text-decoration:none;font:400 clamp(16px,2vw,19px)/1 Logo,sans-serif;padding:12px 16px 13px;min-height:44px;display:inline-flex;align-items:center}
+.toc a:hover{background:var(--k);color:var(--w)}
+.toc a:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+/* sections */
+.sec{padding:clamp(40px,6vw,72px) 0 0;scroll-margin-top:8px}
+.shead{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:clamp(8px,2vw,24px)}
+.shead .mid{text-align:center;padding-bottom:8px}
+.shead.one{grid-template-columns:1fr auto}.shead.one .mid{text-align:left}
+.shead h2{margin:.3em 0 0;font:400 clamp(48px,8vw,92px)/.95 Logo,sans-serif;letter-spacing:-.02em}
+.shead p{margin:.8em 0 0;font-weight:700;font-size:clamp(14px,1.6vw,15px)}
+.bar{margin-top:14px;background:var(--k);color:var(--y);padding:12px 16px;font:400 clamp(20px,2.6vw,26px)/1.2 Logo,sans-serif;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bar small{color:var(--w);font:700 13px/1.5 NotoJP,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px solid var(--k);border-left:3px solid var(--k)}
+.cell{border-right:3px solid var(--k);border-bottom:3px solid var(--k);padding:16px 18px;display:flex;flex-direction:column;background:var(--y)}
+.cell.w2{grid-column:span 2}
+.art{display:flex;justify-content:center;gap:14px;margin-bottom:10px}
+.ic{position:relative;width:96px;height:96px;border-radius:50%;background:var(--b);flex:none}
+.ic svg{position:absolute;inset:3px;width:90px;height:90px}
+.mark{position:absolute;right:-6px;top:-6px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:400 26px/1 Logo,sans-serif;color:var(--w)}
+.ok{background:var(--c)}.ng{background:var(--k)}
+.cell h3{margin:0;display:flex;align-items:center;gap:8px;font:400 21px/1.2 Logo,sans-serif}
+.cell h3::before{content:"";flex:none;width:20px;height:20px;border:3px solid var(--k);background:var(--w)}
+.cell p{margin:8px 0 0;font-size:14px;line-height:1.75}
+.tip{margin-top:auto!important;padding-top:10px;font-size:13px!important}
+.tip b{display:inline-block;background:var(--k);color:var(--w);font:400 13px/1 Logo,sans-serif;padding:4px 7px 5px;margin-right:6px}
+.whoc{position:relative;align-items:center;justify-content:flex-end;min-height:280px;overflow:hidden;--s:1}
+.whoc .dc{position:absolute;left:50%;top:44px;width:210px;aspect-ratio:1;margin-left:-105px;border-radius:50%;background:var(--b)}
+.whoc .pp{position:relative}
+.disc{position:absolute;border-radius:50%;background:var(--b);z-index:0}
+.side{position:relative}.side .pp{position:relative}
+.side .disc{width:calc(var(--h)*.95px*var(--s,1));aspect-ratio:1;left:50%;top:calc(var(--h)*.08px*var(--s,1));transform:translateX(-50%)}
+.side{--h:212}.shead{margin-bottom:24px}
+.foot{margin-top:clamp(40px,6vw,72px);background:var(--b);color:var(--w)}
+.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+.foot .msg{font:400 clamp(22px,3vw,30px)/1.3 Logo,sans-serif}
+.foot .sub{margin-top:6px;font-weight:700;font-size:14px}
+.foot img{height:clamp(64px,9vw,90px);display:block}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cell.w2{grid-column:span 2}}
+@media (max-width:600px){
+ .grid{grid-template-columns:1fr}.cell.w2{grid-column:auto}
+ .crew{--s:.5;gap:2px}
+ .picks{flex-wrap:nowrap;gap:6px}.picks svg{width:58px}
+ .shead{grid-template-columns:1fr 1fr;--s:.62}.shead .mid{grid-column:1/-1;grid-row:1}.shead .side{grid-row:2;justify-self:center}
+ .shead.one{grid-template-columns:1fr}.shead.one .side{grid-row:2}
+ .ic{width:84px;height:84px}.ic svg{width:78px;height:78px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 新人補助学生ページ */
+p,h2,h3,.msg{word-break:auto-phrase;line-break:strict}
+.pp img{width:auto}.name{white-space:nowrap}
+.hero h1{font-size:clamp(52px,11vw,124px)}.hero h1 span{font-size:.6em}
+.big .ic{width:128px;height:128px}.big .ic svg{width:122px;height:122px}
+.big h3{font-size:23px}.big p{font-size:15px}
+.star{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:28px;align-items:center}
+.star .art{margin:0}.star .ic{width:170px;height:170px}.star .ic svg{width:164px;height:164px}
+.star h3{font-size:clamp(25px,3.2vw,36px);flex-wrap:wrap}.star p{font-size:16px}
+.must2{background:var(--c);color:var(--w);font-size:18px;line-height:1;padding:6px 10px 8px}
+.must{font-weight:700;background:var(--c);color:var(--w);padding:1px 5px}
+.small .r{display:flex;align-items:center;gap:14px}
+.small .ic{width:72px;height:72px}.small .ic svg{width:66px;height:66px}
+.more{margin:20px 0 0;font-weight:700}
+.more a{display:inline-flex;align-items:center;min-height:44px;color:var(--k);text-underline-offset:4px}
+.more a:hover{background:var(--k);color:var(--y)}.more a:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+.sec{overflow-x:clip}.hero .lead{max-width:none}
+@media (min-width:601px) and (max-width:860px){
+ #g1{grid-template-columns:repeat(3,minmax(0,1fr))}#g1 h3{font-size:20px}
+ #g3>:last-child{grid-column:span 2}
+ .grid .star{grid-column:auto;display:flex}.star .art{margin-bottom:10px}.star .ic{width:128px;height:128px}.star .ic svg{width:122px;height:122px}.star p{font-size:15px}
+}
+@media (max-width:600px){
+ .small,.big{padding:16px}
+ .big .ic{width:104px;height:104px}.big .ic svg{width:98px;height:98px}
+ .star{display:flex}.star .art{margin-bottom:10px}.star .ic{width:128px;height:128px}.star .ic svg{width:122px;height:122px}
+ .cell p{font-size:15px}
+ .hero h1{font-size:clamp(46px,14.4vw,80px)}
+ .hero .sun{width:76px;top:-22px;right:-18px}
+ .crew{--s:.44;gap:3px}.crew .name{font-size:12px;padding:4px 6px 5px}
+}
+@media (max-width:350px){.crew{--s:.38}.crew .name{font-size:11px;padding:3px 4px 4px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="sun" aria-hidden="true"></div>
+ <div class="wrap">
+  <span class="tag">スキー実習 新人補助学生のみんなへ</span>
+  <h1>補助学生なら<span>これも持っていこう！</span></h1>
+  <p class="lead">去年の補助学生から、今年はじめて参加するみんなへのおすすめ10品です。</p>
+  <div class="picks" id="picks" aria-hidden="true"></div>
+ </div>
+ <div class="band">
+  <div class="crew">
+   <figure class="pp" style="--h:240"><img src="img/hassy_2.webp" width="662" height="900" alt="Hassy"><span class="name" style="--o:-0.115">Hassy</span></figure>
+   <figure class="pp" style="--h:180"><img src="img/mao_ue.webp" width="925" height="900" alt="Mao"><span class="name" style="--o:-0.042">Mao</span></figure>
+   <figure class="pp" style="--h:155"><img src="img/yuzu-pon_ue.webp" width="1093" height="900" alt="yuzu-pon"><span class="name" style="--o:0.034">yuzu-pon</span></figure>
+   <figure class="pp" style="--h:240"><img class=flip src="img/shake-chan_2.webp" width="558" height="900" alt="shake-chan"><span class="name" style="--o:0.041">shake-chan</span></figure>
+  </div>
+  <p class="who">去年の補助学生4人のおすすめ</p>
+  <nav class="toc" aria-label="目次"><a href="#slope">ゲレンデで</a><a href="#care">宿で・体のケア</a><a href="#common">みんな共通の15品</a></nav>
+ </div>
+</header>
+<main>
+<section class="sec" id="slope"><div class="wrap">
+ <div class="shead one">
+  <div class="mid"><h2>ゲレンデで</h2><p>いつでも水が飲めるように、3つセットで。</p></div>
+  <div class="side" style="--h:200"><div class="disc"></div><figure class="pp" style="--h:200"><img class=flip src="img/mao.webp" width="716" height="900" alt="Mao" loading=lazy><span class="name" style="--o:0.125">Mao</span></figure></div>
+ </div>
+ <div class="grid" id="g1"></div>
+</div></section>
+<section class="sec" id="care"><div class="wrap">
+ <div class="shead one">
+  <div class="mid"><h2>宿で・<span style="display:inline-block">体のケア</span></h2><p>疲れをためずに、最終日まで元気に過ごすために。</p></div>
+  <div class="side" style="--h:200"><div class="disc"></div><figure class="pp" style="--h:200"><img class=flip src="img/shake-chan_2.webp" width="558" height="900" alt="shake-chan" loading=lazy><span class="name" style="--o:0.041">shake-chan</span></figure></div>
+ </div>
+ <div class="grid" id="g2"></div>
+</div></section>
+<section class="sec" id="common"><div class="wrap">
+ <div class="shead one">
+  <div class="mid"><h2>みんな共通の<span style="display:inline-block">おすすめ15</span></h2><p>一般学生にもすすめている、あると便利な持ち物です。こっちも忘れずにチェック！</p></div>
+  <div class="side" style="--h:190"><div class="disc"></div><figure class="pp" style="--h:190"><img class=flip src="img/yuzu-pon.webp" width="630" height="900" alt="yuzu-pon" loading=lazy><span class="name" style="--o:0.1">yuzu-pon</span></figure></div>
+ </div>
+ <div class="grid" id="g3"></div>
+ <p class="more"><a href="../leaflet/">共通の持ち物のくわしい説明を見る</a></p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+ <div><div class="msg">わからないことは、先輩の補助学生に聞いてね！</div><div class="sub">「必ず持ってくるもの」は、大学の持ち物リストを確認してね。</div></div>
+ <img src="img/logo-white.webp" alt="NSSU SKI PRACTICUM">
+</div></footer>
+<script>
+{
+const K='#333',C='#ef3b2c',W='#fff',Y='#ffe600',S='#f2c9a5';
+const st=`stroke="${K}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`;
+const I={
+bala:`<path d="M55 12C33 12 20 29 20 52v38c0 7 5 12 12 12h46c7 0 12-5 12-12V52c0-23-13-40-35-40z" fill="${C}" ${st}/><rect x="30" y="44" width="50" height="20" rx="10" fill="${S}" ${st}/><circle cx="45" cy="54" r="3" fill="${K}"/><circle cx="65" cy="54" r="3" fill="${K}"/><path d="M34 80h42M34 90h42" ${st} fill="none"/>`,
+leash:`<rect x="10" y="66" width="92" height="14" rx="7" fill="${Y}" ${st} transform="rotate(-18 55 73)"/><path d="M40 60c-6-10 4-16 8-8s-6 14-2 20 12-4 8-12 2-16 8-8-4 16 2 20 14-2 10-12" fill="none" stroke="${C}" stroke-width="5" stroke-linecap="round"/><circle cx="40" cy="62" r="6" fill="${W}" ${st}/><circle cx="78" cy="48" r="6" fill="${W}" ${st}/>`,
+strap:`<path d="M30 54c0-14 8-24 20-24h10c12 0 20 10 20 24v18H30z" fill="${K}" ${st}/><path d="M80 56c10-4 16 2 14 10" fill="none" stroke="${K}" stroke-width="7" stroke-linecap="round"/><rect x="28" y="70" width="54" height="16" fill="${W}" ${st}/><path d="M55 86c-4 10 2 18 10 18" fill="none" stroke="${C}" stroke-width="5" stroke-linecap="round"/><rect x="60" y="98" width="16" height="10" rx="3" fill="${C}" ${st}/>`,
+glove:`<path d="M36 100V58l-8-14c-3-6 5-10 9-5l7 10V22c0-6 9-6 9 0v26V16c0-6 9-6 9 0v32V20c0-6 9-6 9 0v30V30c0-6 9-6 9 0v44c0 16-10 26-24 26z" fill="${W}" ${st}/><g fill="${C}"><circle cx="49" cy="20" r="3"/><circle cx="58" cy="14" r="3"/><circle cx="67" cy="18" r="3"/><circle cx="76" cy="28" r="3"/></g>`,
+fleece:`<path d="M38 18l17 8 17-8 22 12 8 40-14 4-4-20v50H26V54l-4 20-14-4 8-40z" fill="${C}" ${st}/><path d="M55 26v78" ${st} fill="none"/><path d="M44 20l11 12 11-12" fill="${W}" ${st}/><path d="M30 92h50" stroke="${W}" stroke-width="4" stroke-dasharray="4 5"/>`,
+kairo:`<rect x="24" y="40" width="62" height="58" rx="6" fill="${W}" ${st}/><rect x="34" y="52" width="42" height="34" rx="3" fill="${Y}" ${st}/><path d="M36 30c-6-6 6-10 0-18M55 30c-6-6 6-10 0-18M74 30c-6-6 6-10 0-18" fill="none" stroke="${C}" stroke-width="5" stroke-linecap="round"/>`,
+lip:`<rect x="40" y="16" width="30" height="34" rx="5" fill="${C}" ${st}/><rect x="40" y="50" width="30" height="50" rx="5" fill="${W}" ${st}/><path d="M48 60v30" stroke="${Y}" stroke-width="8" stroke-linecap="round"/><path d="M40 50h30" ${st}/>`,
+gog:`<path d="M10 56c0-4 4-6 8-6h4M88 50h4c4 0 8 2 8 6" fill="none" stroke="${C}" stroke-width="8" stroke-linecap="round"/><path d="M22 42c0-6 6-10 12-10h42c6 0 12 4 12 10v20c0 8-6 14-14 14H68c-6 0-8-8-13-8s-7 8-13 8h-6c-8 0-14-6-14-14z" fill="${K}" ${st}/><path d="M29 44c0-3 3-5 6-5h40c3 0 6 2 6 5v16c0 5-4 9-9 9h-3c-5 0-8-7-14-7s-9 7-14 7h-3c-5 0-9-4-9-9z" fill="${Y}"/><path d="M36 46l10 0M38 52l6 0" stroke="${W}" stroke-width="4" stroke-linecap="round"/>`,
+sun:`<path d="M8 46h94" ${st}/><path d="M12 46h36v14c0 10-8 18-18 18s-18-8-18-18zM62 46h36v14c0 10-8 18-18 18s-18-8-18-18z" fill="${K}" ${st}/><path d="M20 54l10 0M70 54l10 0" stroke="${W}" stroke-width="4" stroke-linecap="round"/><path d="M48 50c4-4 10-4 14 0" fill="none" ${st}/>`,
+phone:`<path d="M30 24C30 60 80 60 80 24" fill="none" stroke="${C}" stroke-width="6" stroke-linecap="round"/><rect x="34" y="40" width="42" height="68" rx="8" fill="${K}" ${st}/><rect x="40" y="48" width="30" height="48" rx="3" fill="${W}"/><circle cx="55" cy="101" r="2.5" fill="${W}"/>`,
+shoeOk:`<path d="M14 78c0-14 10-24 24-24h18c8 0 14-8 22-8h4c10 0 16 10 16 22v12H14z" fill="${W}" ${st}/><path d="M60 46c4-10 14-14 24-10 8 4 12 12 12 22" fill="${Y}" ${st}/><path d="M12 80h88v8c0 4-3 6-6 6H18c-3 0-6-2-6-6z" fill="${C}" ${st}/>`,
+shoeNg:`<path d="M14 80c0-12 8-20 20-20h22c10 0 18-10 30-10h6c6 0 8 4 8 10v20z" fill="${W}" ${st}/><path d="M12 80h88v8c0 4-3 6-6 6H18c-3 0-6-2-6-6z" fill="${K}" ${st}/>`,
+cup:`<path d="M26 34h50v48c0 10-8 18-18 18H44c-10 0-18-8-18-18z" fill="${W}" ${st}/><path d="M76 46h8c8 0 12 6 12 12s-4 12-12 12h-8" fill="none" ${st}/><path class="stm" d="M38 24c-4-4 4-8 0-12M52 24c-4-4 4-8 0-12M66 24c-4-4 4-8 0-12" fill="none" stroke="${W}" stroke-width="4" stroke-linecap="round"/><rect x="26" y="34" width="50" height="10" fill="${C}" stroke="${K}" stroke-width="4"/>`,
+tea:`<path d="M55 12v30" ${st}/><rect x="40" y="6" width="30" height="16" fill="${C}" ${st}/><path d="M32 42h46l6 52c0 6-4 10-10 10H36c-6 0-10-4-10-10z" fill="${W}" ${st}/><path d="M36 70c10-6 28 6 38 0v24H36z" fill="#9cc55a" opacity=".9"/><path d="M32 42h46l6 52c0 6-4 10-10 10H36c-6 0-10-4-10-10z" fill="none" ${st}/>`,
+snack:`<path d="M14 40l16 8-16 8zM96 40l-16 8 16 8z" fill="${C}" ${st}/><rect x="28" y="34" width="54" height="28" rx="14" fill="${C}" ${st}/><path d="M42 40v16M55 40v16M68 40v16" stroke="${W}" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="86" r="18" fill="#e0a64e" ${st}/><g fill="${K}"><circle cx="34" cy="82" r="2.5"/><circle cx="44" cy="90" r="2.5"/><circle cx="44" cy="78" r="2.5"/></g><rect x="62" y="70" width="34" height="34" rx="4" fill="${W}" ${st} transform="rotate(10 79 87)"/>`,
+ticket:`<path d="M55 30V14" stroke="${K}" stroke-width="3"/><circle cx="55" cy="14" r="9" fill="${C}" ${st}/><rect x="28" y="30" width="54" height="72" rx="6" fill="${W}" ${st}/><rect x="35" y="42" width="40" height="30" rx="2" fill="${Y}" ${st}/><path d="M42 50h26M42 60h16" ${st}/><path d="M38 84h34M38 93h22" stroke="${K}" stroke-width="3" stroke-linecap="round" opacity=".5"/>`,
+med:`<g transform="rotate(-30 40 56)"><rect x="18" y="44" width="48" height="24" rx="12" fill="${W}" ${st}/><path d="M42 44h12a12 12 0 0 1 0 24H42z" fill="${C}" ${st}/></g><g transform="rotate(25 74 76)"><rect x="50" y="64" width="48" height="24" rx="12" fill="${W}" ${st}/><path d="M74 64h12a12 12 0 0 1 0 24H74z" fill="${Y}" ${st}/></g>`,
+net:`<path d="M30 30h50l8 62c0 6-5 10-10 10H32c-5 0-10-4-10-10z" fill="${W}" ${st}/><path d="M36 30l-6 72M50 30l-2 72M64 30l2 72M78 30l6 72M26 52h58M24 74h62" stroke="${K}" stroke-width="2" opacity=".5"/><rect x="40" y="22" width="30" height="10" fill="${C}" ${st}/>`,
+hanger:`<path d="M55 30c0-10 12-10 12-2 0 6-12 6-12 14L14 78h82z" fill="none" ${st}/><path d="M14 78h82" ${st}/>`,
+clips:`<path d="M55 10c8 0 8 10 0 12v8" fill="none" ${st}/><ellipse cx="55" cy="38" rx="40" ry="10" fill="${C}" ${st}/><g ${st} fill="none"><path d="M24 44v18M42 47v20M55 48v20M68 47v20M86 44v18"/></g><g fill="${Y}" ${st}><rect x="19" y="62" width="10" height="16" rx="2"/><rect x="37" y="67" width="10" height="16" rx="2"/><rect x="50" y="68" width="10" height="16" rx="2"/><rect x="63" y="67" width="10" height="16" rx="2"/><rect x="81" y="62" width="10" height="16" rx="2"/></g><path d="M44 84h24v14H44z" fill="${W}" ${st}/>`
+};
+
+I.bag=`<path d="M38 26c0-20 34-20 34 0" fill="none" ${st}/><path d="M22 46c0-14 8-22 22-22h22c14 0 22 8 22 22v44c0 7-5 12-12 12H34c-7 0-12-5-12-12z" fill="${C}" ${st}/><path d="M22 50c12 10 54 10 66 0" fill="none" ${st}/><rect x="49" y="50" width="12" height="14" rx="3" fill="${Y}" ${st}/><rect x="33" y="70" width="44" height="23" rx="5" fill="${W}" ${st}/><path d="M40 77h30" ${st}/>`;
+I.coffee=`<path d="M22 42h56v36c0 11-8 18-18 18H40c-10 0-18-7-18-18z" fill="${W}" ${st}/><path d="M78 52h6c8 0 12 5 12 11s-4 11-12 11h-6" fill="none" ${st}/><ellipse cx="50" cy="42" rx="28" ry="8" fill="#8a5630" ${st}/><path class="stm" d="M40 28c-5-5 5-9 0-15M58 28c-5-5 5-9 0-15" fill="none" stroke="${W}" stroke-width="5" stroke-linecap="round"/><path d="M50 58c-9 7-9 18 0 25 9-7 9-18 0-25z" fill="#9cc55a" ${st}/>`;
+I.drink=`<rect x="42" y="8" width="26" height="14" rx="3" fill="${Y}" ${st}/><path d="M44 22h22v8c0 5 10 8 10 18v46c0 5-4 8-8 8H42c-4 0-8-3-8-8V48c0-10 10-13 10-18z" fill="#8a5630" ${st}/><path d="M34 52h42v34H34z" fill="${W}" ${st}/><path d="M58 55l-12 16h8l-3 12 13-17h-8z" fill="${C}"/>`;
+I.jar=`<rect x="32" y="12" width="46" height="18" rx="4" fill="${W}" ${st}/><path d="M30 30h50c5 0 8 4 8 9v53c0 6-4 10-10 10H32c-6 0-10-4-10-10V39c0-5 3-9 8-9z" fill="#8a5630" ${st}/><path d="M22 48h66v36H22z" fill="${Y}" ${st}/><g fill="${W}" ${st}><circle cx="42" cy="66" r="9"/><circle cx="67" cy="66" r="9"/></g>`;
+I.pain=`<rect x="16" y="22" width="78" height="66" rx="8" fill="${W}" ${st}/><g fill="${C}" ${st}><circle cx="35" cy="42" r="8"/><circle cx="55" cy="42" r="8"/><circle cx="75" cy="42" r="8"/><circle cx="35" cy="67" r="8"/><circle cx="55" cy="67" r="8"/></g><circle cx="75" cy="67" r="8" fill="none" stroke="${K}" stroke-width="3" stroke-dasharray="4 5"/>`;
+I.roller=`<g transform="rotate(-24 55 55)"><path d="M26 32h62v46H26z" fill="${C}" ${st}/><path d="M42 32v46M58 32v46M74 32v46M26 47h62M26 63h62" stroke="${K}" stroke-width="3"/><ellipse cx="88" cy="55" rx="10" ry="23" fill="${C}" ${st}/><ellipse cx="26" cy="55" rx="12" ry="23" fill="${W}" ${st}/><ellipse cx="26" cy="55" rx="5" ry="11" fill="${K}"/></g>`;
+I.humid=`<path d="M42 40h26c13 0 20 12 20 28v22c0 7-5 12-12 12H34c-7 0-12-5-12-12V68c0-16 7-28 20-28z" fill="${W}" ${st}/><rect x="44" y="31" width="22" height="10" rx="3" fill="${C}" ${st}/><path d="M55 54c-9 12-12 16-12 22a12 12 0 0 0 24 0c0-6-3-10-12-22z" fill="#8fd0ff" ${st}/><path class="stm" d="M55 24c-7-6 7-10 0-18M38 26c-7-5 3-9-4-16M72 26c7-5-3-9 4-16" fill="none" stroke="${W}" stroke-width="5" stroke-linecap="round"/>`;
+I.shampoo=`<path d="M55 30V14h-22c-5 0-7 3-7 8" fill="none" stroke="${K}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="42" y="26" width="26" height="13" rx="3" fill="${Y}" ${st}/><path d="M36 39h38c7 0 10 5 10 11v42c0 6-4 10-10 10H36c-6 0-10-4-10-10V50c0-6 3-11 10-11z" fill="${C}" ${st}/><rect x="35" y="56" width="40" height="30" rx="4" fill="${W}" ${st}/><path d="M45 71h20" ${st}/>`;
+I.water=`<rect x="45" y="6" width="20" height="13" rx="3" fill="${C}" ${st}/><path d="M46 19h18v7c0 6 12 9 12 20v50c0 5-4 8-8 8H42c-4 0-8-3-8-8V46c0-11 12-14 12-20z" fill="${W}" ${st}/><path d="M36 76c7-6 12 5 19 0s12-5 19 0v19c0 5-3 7-7 7H43c-4 0-7-2-7-7z" fill="#8fd0ff"/><path d="M34 50h42v19H34z" fill="${Y}" ${st}/>`;
+I.holder=`<path d="M42 40C28 8 82 8 68 40" fill="none" stroke="${C}" stroke-width="7" stroke-linecap="round"/><rect x="46" y="22" width="18" height="12" rx="3" fill="${W}" ${st}/><path d="M46 34h18l8 14H38z" fill="${W}" ${st}/><path d="M34 48h42v48c0 5-4 8-8 8H42c-4 0-8-3-8-8z" fill="${K}" ${st}/><path d="M34 60h42" stroke="${Y}" stroke-width="6"/><rect x="44" y="72" width="22" height="18" rx="3" fill="${C}" stroke="${W}" stroke-width="3"/>`;
+
+const slope=[
+['bag','小さいかばん','水や小物をまとめて、身につけたまま滑れる。体に沿って揺れにくいものを。'],
+['water','小さい水','雪山は寒くても乾燥していて、滑れば汗もかく。小さめのペットボトルで。'],
+['holder','ペットボトルホルダー','水をさっと取り出せて、手もふさがらない。しっかり留まるものを。']
+];
+const care=[
+['pain','鎮痛剤','長時間ブーツを履きっぱなしになるので、錠剤のものがあるとマジで楽になる。用法・用量は守ってね。'],
+['roller','マッサージ・ストレッチ道具','マッサージガンなど。おすすめはフォームローラーとコンプレフロスバンド。'],
+['drink','リポビタンD','疲れがたまってきたときの1本に。箱で買って持っていくといい。'],
+['jar','栄養剤・整腸剤','食事が偏りがちになるので、エビオスやビオフェルミンなどの整腸剤系もあるといい。'],
+['coffee','お茶・コーヒーなど','部屋でほっとひと息つきたいときに。いつも飲んでいる好きなものを。'],
+['humid','加湿器','部屋はとても乾燥する。のどを守るためにも、小さいものが1台あると安心。'],
+0,
+['shampoo','いつものシャンプー<span class="must2">マジ必須！</span>','自分がふだん使っているシャンプーなどを持っていこう。<br>去年Hassyは、備え付けのシャンプーが合わなすぎて髪を痛めました…。',1]
+];
+const all=[
+['bala','バラクラバ','顔から首まで覆えて、吹雪やリフトの上でも寒くない。'],
+['ticket','リフト券ホルダー','毎年なくす人がいます。必ず腕に付けっぱなしに！'],
+['strap','リストストラップ','グローブを外しても、リフトの上から落とさない。'],
+['glove','インナーグローブ','焼額山の寒さは別格。1枚あるだけで全然違う。'],
+['fleece','インナーフリース','なければ、ウィンドブレーカーを中に着るだけでも違う。'],
+['kairo','カイロ','ポケット用と貼るタイプを、日数分＋予備で。'],
+['lip','リップクリーム','雪山はとても乾燥する。UVカット入りがおすすめ。'],
+['gog','ゴーグル','まぶしさや吹雪から目を守る。サングラスよりこっち。'],
+['phone','スマホショルダー','首や肩から下げれば、落とさないし、すぐ出せる。'],
+['shoeOk','スリップオンの靴','<span class="must">かかとのある靴は必須！</span>脱ぎ履きしやすいスリップオンが便利。スリッパはNG。'],
+['cup','コップ','部屋での飲み物や、うがいに使える。'],
+['tea','お茶パック','水筒やペットボトルの水に入れるだけでお茶に。'],
+['snack','お菓子','班員に配れるように多めに。全体でもなるべく用意するけど、遭難したときの非常食にもなるので絶対あった方がいい。'],
+['med','常備薬・かぜ薬','寒さと疲れで体調を崩す人も。いつもの薬があると安心。'],
+['clips','洗たくセット','ネット・ハンガー・洗たくばさみ付きハンガー。ぬれたものを部屋で干せる。']
+];
+const ic=k=>`<div class="ic"><svg viewBox="0 0 110 110" aria-hidden="true"><g>${I[k]}</g></svg></div>`;
+const big=x=>x?`<div class="cell big${x[3]?' w2 star':''}"><div class="art">${ic(x[0])}</div><div><h3>${x[1]}</h3><p>${x[2]}</p></div></div>`:`<div class="cell whoc"><div class="dc"></div><figure class="pp" style="--h:210"><img src="img/hassy_2.webp" width="662" height="900" alt="Hassy" loading=lazy><span class="name" style="--o:-0.115">Hassy</span></figure></div>`;
+const small=x=>`<div class="cell small"><div class="r">${ic(x[0])}<h3>${x[1]}</h3></div><p>${x[2]}</p></div>`;
+const put=(id,h)=>{document.getElementById(id).innerHTML=h};
+put('picks',['bag','pain','shampoo','drink','roller'].map(k=>`<svg viewBox="0 0 110 110"><g>${I[k]}</g></svg>`).join(''));
+put('g1',slope.map(big).join(''));put('g2',care.map(big).join(''));put('g3',all.map(small).join(''));
+const fitSvg=(sel,k)=>{for(const sv of document.querySelectorAll(sel)){const b=sv.firstElementChild.getBBox();const w=b.width+5,h=b.height+5;const S=k?Math.hypot(w,h)/k:Math.max(w,h);sv.setAttribute('viewBox',`${b.x+b.width/2-S/2} ${b.y+b.height/2-S/2} ${S} ${S}`)}};
+fitSvg('.ic svg',.86);fitSvg('.picks svg',0);
+}
+</script>
+</body>
+</html>
